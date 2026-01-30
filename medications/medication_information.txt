@@ -1,0 +1,93 @@
+Common Medications Guide
+Metformin (Glucophage)
+Classification: Biguanide antidiabetic agent
+Indications:
+
+Type 2 Diabetes Mellitus
+Polycystic Ovary Syndrome (off-label)
+Prediabetes prevention
+
+Dosing:
+
+Initial: 500mg once or twice daily with meals
+Titration: Increase by 500mg weekly
+Maximum: 2000-2550mg daily in divided doses
+Extended-release: 500-2000mg once daily with evening meal
+
+Mechanism of Action:
+Decreases hepatic glucose production, decreases intestinal absorption of glucose, and improves insulin sensitivity.
+Common Side Effects:
+
+Gastrointestinal upset (30-40% of patients)
+Diarrhea (usually resolves within 2 weeks)
+Nausea
+Metallic taste
+Vitamin B12 deficiency (with long-term use)
+
+Serious Side Effects:
+
+Lactic acidosis (rare but serious)
+Signs: muscle pain, difficulty breathing, stomach pain, dizziness
+
+Contraindications:
+
+Severe kidney disease (eGFR <30 mL/min/1.73m²)
+Acute or chronic metabolic acidosis
+Severe liver disease
+Acute heart failure
+Iodinated contrast procedures (hold 48 hours before/after)
+
+Drug Interactions:
+
+Alcohol: Increased risk of lactic acidosis
+Cimetidine: Increases metformin levels
+Carbonic anhydrase inhibitors: Risk of lactic acidosis
+
+Patient Counseling Points:
+
+Take with food to minimize GI upset
+Do not crush or chew extended-release tablets
+Stay well-hydrated
+Report unusual muscle pain or difficulty breathing immediately
+Inform all healthcare providers before procedures requiring contrast dye
+
+Lisinopril (Prinivil, Zestril)
+Classification: ACE Inhibitor
+Indications:
+
+Hypertension
+Heart failure
+Post-myocardial infarction
+Diabetic nephropathy
+
+Dosing:
+
+Hypertension: 10mg once daily, may increase to 40mg daily
+Heart failure: 5mg once daily initially, target 20-40mg daily
+Post-MI: 5mg within 24 hours, then 5mg after 24 hours, then 10mg daily
+
+Common Side Effects:
+
+Dry cough (10-15% of patients)
+Dizziness
+Headache
+Fatigue
+Hyperkalemia
+
+Serious Side Effects:
+
+Angioedema (discontinue immediately)
+Acute kidney injury
+Severe hypotension
+
+Contraindications:
+
+Pregnancy (Category D)
+History of angioedema
+Bilateral renal artery stenosis
+
+Monitoring:
+
+Blood pressure
+Serum creatinine and potassium within 1-2 weeks of initiation
+Renal function monitoring every 3-6 months

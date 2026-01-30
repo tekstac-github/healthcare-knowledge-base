@@ -1,0 +1,61 @@
+Diabetes Management Protocol
+Version 2.1 | Last Updated: January 2026
+Overview
+This document outlines the standard care protocols for patients diagnosed with Type 2 Diabetes Mellitus. All healthcare providers should follow these guidelines to ensure consistent, evidence-based care.
+Patient Assessment
+Upon diagnosis, patients should receive:
+
+Comprehensive metabolic panel
+HbA1c testing (target: below 7% for most adults)
+Lipid profile assessment
+Kidney function tests (eGFR and urine albumin)
+Retinal examination referral
+Cardiovascular risk assessment
+
+Treatment Protocols
+First-Line Treatment:
+
+Metformin 500mg twice daily with meals
+Lifestyle modification counseling
+Nutritional consultation within 2 weeks
+Blood glucose monitoring education
+
+Second-Line Treatment (if HbA1c remains >7% after 3 months):
+
+Add GLP-1 receptor agonist OR
+Add SGLT2 inhibitor (especially if cardiovascular disease present)
+Consider insulin therapy if HbA1c >9%
+
+Monitoring Schedule
+
+HbA1c testing every 3 months until target achieved, then every 6 months
+Annual comprehensive foot examination
+Annual dilated eye examination
+Quarterly blood pressure checks
+Annual lipid panel
+Biannual kidney function tests
+
+Patient Education Topics
+
+Proper blood glucose monitoring techniques
+Recognition of hypoglycemia symptoms
+Medication adherence importance
+Dietary guidelines (carbohydrate counting)
+Physical activity recommendations (150 minutes/week)
+Foot care practices
+Sick day management
+
+Emergency Protocols
+Severe Hypoglycemia (<54 mg/dL):
+
+Administer 15-20g fast-acting carbohydrates
+Recheck in 15 minutes
+If unconscious, administer glucagon injection
+Call emergency services if no improvement
+
+Hyperglycemic Crisis (>300 mg/dL with symptoms):
+
+Check for ketones
+Ensure adequate hydration
+Contact healthcare provider immediately
+Consider emergency department evaluation
